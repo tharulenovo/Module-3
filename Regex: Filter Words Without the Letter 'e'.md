@@ -13,8 +13,19 @@ To write a Python program that filters out and returns all elements from a list 
    - If **not**, append the word to `l1`.
 5. Print the final filtered list.
 
-## 🧾 Program
-Add code here
-## Output
+## 🧾 Program :
+```
+import re
+l1 = []
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+for i in items:
+    if not re.search(r"e", i):
+        l1.append(i)
+print("Words without 'e':", l1)
+```
+## Output :
+<img width="571" height="195" alt="image" src="https://github.com/user-attachments/assets/3ccb9452-5f9c-4873-af9f-657863150a88" />
 
-## Result
+
+## Result :
+Thus the program executed successfully.
