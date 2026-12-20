@@ -8,10 +8,14 @@ To write a Python program that calculates the **sum of all elements** in a list.
 2. Use Python’s built-in `sum()` function to calculate the total.
 3. Print the result.
 
-## 🧾 Program
+## 🧾 Program :
+```
+items=[153,147,124,102]
+print(sum(items))
+```
 
-Add code here
+## Output :
+<img width="600" height="232" alt="image" src="https://github.com/user-attachments/assets/8b9ed1af-55ab-446d-be50-b6fb0f38d129" />## Output
 
-## Output
-
-## Result
+## Result :
+Thus the program executed successfully.
